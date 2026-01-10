@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+    <header>
+        <!-- Navigation Bar -->
+        <nav class="bg-gradient-to-r from-pink-50 via-red-50 to-purple-100 shadow-md p-4 fixed top-0 left-0 right-0 z-10">
+            <section class="container mx-auto flex justify-between items-center">
+                <h1 class="text-2xl font-bold text-red-600">Gourmet Delights</h1>
+                <ul class="hidden md:flex space-x-6">
+                    <li><a href="index.html" class="text-gray-700 hover:text-red-600">Home</a></li>
+                    <li><a href="menu.html" class="text-gray-700 hover:text-red-600">Menu</a></li>
+                    <li><a href="services.html" class="text-gray-700 hover:text-red-600">Services</a></li>               
+                    <li><a href="about.html" class="text-gray-700 hover:text-red-600">About Us</a></li>
+                    <li><a href="cart.html" class="text-gray-700 hover:text-red-600">Cart</a></li>
+                    <li><a href="profile.html" class="text-gray-700 hover:text-red-600">Profile</a>
+                    </li>
+                </ul>
+                <button class="lg:hidden absolute right-4">=</button>
+            </section>
+        </nav>
+    </header>>
+
+    <div class="max-w-7xl mx-auto py-8 mt-16">
+        <h1 class="text-3xl font-bold mb-4 text-center">Checkout</h1>
+
+        <div class="flex flex-col lg:flex-row gap-6">
+            <div class="lg:w-2/3 bg-white shadow-md rounded-lg p-6">
+                <h2 class="text-2xl font-semibold mb-4">Your Cart</h2>
+
+                <div class="flex items-center justify-between mb-4 border-b pb-4">
+                    <div class="w-24">
+                        <img src="placeholder.jpg" alt="Product image" class="w-full rounded-lg">
+                    </div>
+                    <div class="flex-1 px-4">
+                        <h3 class="text-lg font-medium">Product Name</h3>
+                        <p class="text-gray-600">Price: ₹999.00</p>
+                        <p class="text-gray-600">Quantity: 2</p>
+                    </div>
+                    <div class="text-right">
+                        <p class="text-lg font-bold">₹1998.00</p>
+                    </div>
+                </div>
+
+                <div class="flex justify-between items-center mt-6 border-t pt-4">
+                    <h3 class="text-xl font-semibold">Total:</h3>
+                    <p class="text-2xl font-bold">₹1998.00</p>
+                </div>
+            </div>
+
+            <div class="lg:w-1/3 bg-white shadow-md rounded-lg p-6">
+                <h2 class="text-2xl font-semibold mb-4">Shipping & Payment</h2>
+                <form action="/place-order" method="POST">
+                    <input class="w-full px-3 py-2 border border-gray-300 rounded-lg mb-3" type="text" placeholder="Street Address" required>
+                    <input class="w-full px-3 py-2 border border-gray-300 rounded-lg mb-3" type="text" placeholder="City" required>
+                    <input class="w-full px-3 py-2 border border-gray-300 rounded-lg mb-3" type="text" placeholder="State" required>
+                    <input class="w-full px-3 py-2 border border-gray-300 rounded-lg mb-3" type="text" placeholder="ZIP Code" required>
+                    <input class="w-full px-3 py-2 border border-gray-300 rounded-lg mb-3" type="text" placeholder="Country" required>
+                    <input class="w-full px-3 py-2 border border-gray-300 rounded-lg mb-3" type="text" placeholder="Phone" required>
+                    <select class="w-full px-3 py-2 border border-gray-300 rounded-lg mb-6" required>
+                        <option value="credit card">Credit Card</option>
+                        <option value="debit card">Debit Card</option>
+                        <option value="paypal">PayPal</option>
+                        <option value="cash on delivery">Cash on Delivery</option>
+                    </select>
+                    <button type="submit" class="w-full bg-red-600 text-white py-3 rounded-lg font-semibold hover:red-500">Place Order</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

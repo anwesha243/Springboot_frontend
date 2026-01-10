@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+    <header>
+        <!-- Navigation Bar -->
+        <nav class="bg-gradient-to-r from-pink-50 via-red-50 to-purple-100  shadow-md p-4 fixed top-0 left-0 right-0 z-20">
+            <section class="container mx-auto flex justify-between items-center">
+                <h1 class="text-2xl font-bold text-red-600">Gourmet Delights</h1>
+                <ul class="hidden md:flex space-x-6">
+                    <li><a href="index.html" class="text-gray-700 hover:text-red-600">Home</a></li>
+                    <li><a href="menu.html" class="text-gray-700 hover:text-red-600">Menu</a></li>
+                    <li><a href="services.html" class="text-gray-700 hover:text-red-600">Services</a></li>               
+                    <li><a href="about.html" class="text-gray-700 hover:text-red-600">About Us</a></li>
+                    <li><a href="cart.html" class="text-gray-700 hover:text-red-600">Cart</a></li>
+                    <li><a href="profile.html" class="text-gray-700 hover:text-red-600">Profile</a>
+                    </li>
+                </ul>
+                <button class="lg:hidden absolute right-4">=</button>
+            </section>
+        </nav>
+    </header>
+
+    <div class="max-w-4xl mx-auto mt-28 p-6 bg-white shadow-lg rounded-lg">
+        <div class="text-center">
+            <img class="w-32 h-32 rounded-full mx-auto border-4 border-black" src="profile.jpg" alt="Profile Picture">
+            <h2 class="text-3xl font-semibold text-gray-800 mt-4" id="name">John Doe</h2>
+            <p class="text-gray-600" id="email">john.doe@example.com</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
+            <div class="bg-gray-50 p-4 rounded-lg shadow">
+                <h3 class="text-2xl font-semibold text-gray-800 mb-4">Personal Information</h3>
+                <ul id="info-list">
+                    <li class="mb-2"><strong>Full Name:</strong> <span id="full-name">John Doe</span></li>
+                    <li class="mb-2"><strong>Email:</strong> <span id="email-info">john.doe@example.com</span></li>
+                    <li class="mb-2"><strong>Phone:</strong> <span id="phone-info">Not Provided</span></li>
+                    <li class="mb-2"><strong>Address:</strong> <span id="address-info">Not Provided</span></li>
+                </ul>
+                <button id="edit-btn" class="bg-red-600 text-white py-2 px-4 rounded hover:bg-red-500 mt-2">Edit Information</button>
+            </div>
+
+            <div class="bg-gray-50 p-4 rounded-lg shadow">
+                <h3 class="text-2xl font-medium text-gray-800 mb-4">Order History</h3>
+                <ul class="space-y-2">
+                    <li class="flex justify-between"><span>Order #12345</span> <span>Delivered</span></li>
+                    <li class="flex justify-between"><span>Order #67890</span> <span>Processing</span></li>
+                </ul>
+                <a href="myorder.html" class="block mt-4 text-red-600 hover:underline">View All Orders</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

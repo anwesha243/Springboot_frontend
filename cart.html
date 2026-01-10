@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+    <header>
+        <!-- Navigation Bar -->
+        <nav class="bg-gradient-to-r from-pink-50 via-red-50 to-purple-100 shadow-md p-4 fixed top-0 left-0 right-0 z-10">
+            <section class="container mx-auto flex justify-between items-center">
+                <h1 class="text-2xl font-bold text-red-600">Gourmet Delights</h1>
+                <ul class="hidden md:flex space-x-6">
+                    <li><a href="index.html" class="text-gray-700 hover:text-red-600">Home</a></li>
+                    <li><a href="menu.html" class="text-gray-700 hover:text-red-600">Menu</a></li>
+                    <li><a href="services.html" class="text-gray-700 hover:text-red-600">Services</a></li>               
+                    <li><a href="about.html" class="text-gray-700 hover:text-red-600">About Us</a></li>
+                    <li><a href="cart.html" class="text-gray-700 hover:text-red-600">Cart</a></li>
+                    <li><a href="profile.html" class="text-gray-700 hover:text-red-600">Profile</a>
+                    </li>
+                </ul>
+                <button class="lg:hidden absolute right-4">=</button>
+            </section>
+        </nav>
+    </header>
+    <main class="font-['helvetica_now_display'] mt-10">
+    <div class="container mx-auto mt-16">
+        <div class="flex shadow-md my-10">
+            <div class="w-full bg-white px-10 py-10">
+                <div class="flex justify-between border-b pb-8">
+                    <h1 class="font-semibold text-2xl">Food Cart</h1>
+                    <h2 class="font-semibold text-2xl">2 Items</h2>
+                </div>
+
+                <div class="flex mt-10 mb-5">
+                    <h3 class="font-semibold text-gray-600 text-xs uppercase w-2/5">Product Details</h3>
+                    <h3 class="font-semibold text-gray-600 text-xs uppercase w-1/5 text-center">Quantity</h3>
+                    <h3 class="font-semibold text-gray-600 text-xs uppercase w-1/5 text-center">Price</h3>
+                    <h3 class="font-semibold text-gray-600 text-xs uppercase w-1/5 text-center">Total</h3>
+                </div>
+
+                <!-- Example Product 1 -->
+                <div class="flex items-center hover:bg-gray-100 -mx-8 px-6 py-5">
+                    <div class="flex w-2/5">
+                        <div class="w-20">
+                            <img class="h-24" src="product-image1.jpg" alt="Product Image">
+                        </div>
+                        <div class="flex flex-col justify-center ml-6 flex-grow">
+                            <span class="font-bold text-md">Product Name 1</span>
+                            <button class="font-semibold hover:text-red-500 text-gray-500 text-sm">Remove</button>
+                        </div>
+                    </div>
+                    <div class="flex justify-center w-1/5">
+                        <button class="bg-gray-300 px-2 py-1 rounded">-</button>
+                        <input class="mx-2 border text-center w-8" type="text" value="1" readonly>
+                        <button class="bg-gray-300 px-2 py-1 rounded">+</button>
+                    </div>
+                    <span class="text-center w-1/5 font-semibold text-sm">₹499.00</span>
+                    <span class="text-center w-1/5 font-semibold text-sm">₹499.00</span>
+                </div>
+
+                <!-- Example Product 2 -->
+                <div class="flex items-center hover:bg-gray-100 -mx-8 px-6 py-5">
+                    <div class="flex w-2/5">
+                        <div class="w-20">
+                            <img class="h-24" src="product-image2.jpg" alt="Product Image">
+                        </div>
+                        <div class="flex flex-col justify-center ml-6 flex-grow">
+                            <span class="font-bold text-md">Product Name 2</span>
+                            <button class="font-semibold hover:text-red-500 text-gray-500 text-sm">Remove</button>
+                        </div>
+                    </div>
+                    <div class="flex justify-center w-1/5">
+                        <button class="bg-gray-300 px-2 py-1 rounded">-</button>
+                        <input class="mx-2 border text-center w-8" type="text" value="2" readonly>
+                        <button class="bg-gray-300 px-2 py-1 rounded">+</button>
+                    </div>
+                    <span class="text-center w-1/5 font-semibold text-sm">₹299.00</span>
+                    <span class="text-center w-1/5 font-semibold text-sm">₹598.00</span>
+                </div>
+
+                
+           <!--Check out-->
+                <div class="flex justify-between mt-10">
+                    <a href="/shop" class="flex font-semibold text-red-600 text-lg mt-10">
+                        <svg class="fill-current mr-2 text-red-600 w-4" viewBox="0 0 448 512"><path d="M134.059 296H438.4c6.627 0 12-5.373 12-12V228c0-6.627-5.373-12-12-12H134.059l22.078-21.938c4.686-4.657 4.686-12.215 0-16.971L128.97 140.97c-4.686-4.686-12.284-4.686-16.971 0L9.37 243.556c-4.686 4.686-4.686 12.284 0 16.971l102.628 102.628c4.686 4.686 12.284 4.686 16.971 0l27.168-27.168c4.686-4.686 4.686-12.215 0-16.971L134.059 296z"/></svg>
+                        Continue Shopping
+                    </a>
+                    <div class="text-right">
+                        <h1 class="text-sm font-semibold uppercase mb-5">Subtotal: ₹1,097.00</h1>
+                        <a href="checkout.html" class="bg-red-500 font-semibold hover:bg-red-600 p-3 text-sm text-white uppercase w-full rounded-lg">Checkout</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </main>
+    
+</body>
+</html>

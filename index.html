@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="./output.css">
+    <title>Restaurant</title>
+</head>
+<body class="bg-gray-100">
+
+    <header>
+        <!-- Navigation Bar -->
+        <nav class="bg-gradient-to-r from-pink-50 via-red-50 to-purple-100 shadow-md p-4 fixed top-0 left-0 right-0 z-20">
+            <section class="container mx-auto flex justify-between items-center">
+                <h1 class="text-2xl font-bold text-red-600">Gourmet Delights</h1>
+        
+                <!-- Desktop Navigation -->
+                <ul id="nav-menu" class="hidden md:flex space-x-6">
+                    <li><a href="index.html" class="text-gray-700 hover:text-red-600">Home</a></li>
+                    <li><a href="menu.html" class="text-gray-700 hover:text-red-600">Menu</a></li>
+                    <li><a href="services.html" class="text-gray-700 hover:text-red-600">Services</a></li>
+                    <li><a href="about.html" class="text-gray-700 hover:text-red-600">About Us</a></li>
+                    <li><a href="cart.html" class="text-gray-700 hover:text-red-600">Cart</a></li>
+                    <li><button class="text-gray-700 hover:text-red-600">Profile</button></li>
+                </ul>
+        
+                <!-- Hamburger Button -->
+                <button id="menu-toggle" class="lg:hidden text-2xl text-gray-700 focus:outline-none">
+                    ☰
+                </button>
+            </section>
+        
+            <!-- Mobile Menu -->
+            <ul id="mobile-menu" class="hidden flex-col space-y-4 bg-white p-5 mt-4 rounded-md shadow-lg md:hidden h-screen">
+                <li><a href="index.html" class="text-gray-700 hover:text-red-600 block">Home</a></li>
+                <li><a href="menu.html" class="text-gray-700 hover:text-red-600 block">Menu</a></li>
+                <li><a href="services.html" class="text-gray-700 hover:text-red-600 block">Services</a></li>
+                <li><a href="about.html" class="text-gray-700 hover:text-red-600 block">About Us</a></li>
+                <li><a href="cart.html" class="text-gray-700 hover:text-red-600 block">Cart</a></li>
+                <li><button class="text-gray-700 hover:text-red-600 block">Profile</button></li>
+            </ul>
+        </nav>
+        
+        <!-- JavaScript for Menu Toggle -->
+        <script>
+            document.getElementById("menu-toggle").addEventListener("click", function () {
+                const mobileMenu = document.getElementById("mobile-menu");
+                mobileMenu.classList.toggle("hidden");
+            });
+        </script>
+        
+    </header>
+    <main>
+     <!-- Hero Section -->
+     <section id="home" class="container relative h-screen flex items-center justify-center bg-cover bg-center text-white text-center p-6" 
+     style="background-image: url('https://images.pexels.com/photos/1640772/pexels-photo-1640772.jpeg');">
+        <div class="absolute inset-0 bg-gray-700 opacity-50"></div>
+        <section class="relative z-10 p-8 rounded-lg">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">Experience the Taste of Excellence</h1>
+            <p class="text-lg md:text-2xl mb-6">Delicious food made with passion and fresh ingredients.</p>
+            <a href="menu.html" class="bg-red-600 text-white font-semibold px-6 py-3 rounded-lg shadow-lg hover:bg-red-700">View Menu</a>
+        </section>
+     </section>
+ 
+
+    <!-- Services Section -->
+    <section class="p-10 text-center">
+        <h2 class="text-4xl font-bold text-gray-800 mb-6">Our Services</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto mb-8">We offer exceptional services to make your events special, from private parties to grand wedding celebrations.</p>
+        <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+            <article class="bg-white p-4 rounded-lg shadow-lg hover:scale-105 transition">
+                <img src="https://5.imimg.com/data5/SELLER/Default/2024/12/470589060/MR/WY/SM/217394562/wedding-catering-services.jpg" alt="Private Party" class="w-full h-52 object-cover rounded-lg">
+                <h3 class="text-xl font-semibold mt-4">Private Party</h3>
+                <p class="text-gray-600 mt-2">Celebrate with family and friends in an intimate and cozy setting.</p>
+            </article>
+            <article class="bg-white p-4 rounded-lg shadow-lg hover:scale-105 transition">
+                <img src="https://cdn0.weddingwire.in/vendor/1146/3_2/640/jpg/wedding-caterers-in-time-catering-catering-setup-11_15_461146-170428302864542.jpeg" alt="Wedding" class="w-full h-52 object-cover rounded-lg">
+                <h3 class="text-xl font-semibold mt-4">Wedding Catering</h3>
+                <p class="text-gray-600 mt-2">Make your special day unforgettable with our delicious wedding catering.</p>
+            </article>
+            <article class="bg-white p-4 rounded-lg shadow-lg hover:scale-105 transition">
+                <img src="https://divinecaterers.in/wp-content/uploads/2024/04/image4-2.webp" alt="Corporate Events" class="w-full h-52 object-cover rounded-lg">
+                <h3 class="text-xl font-semibold mt-4">Corporate Events</h3>
+                <p class="text-gray-600 mt-2">Impress your guests with exquisite dishes at your corporate gatherings.</p>
+            </article>
+        </section>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="" class="bg-gray-200 p-10 text-center">
+        <h2 class="text-3xl font-bold text-gray-800 mb-4">Chef's Speciality</h2>
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+            <article class="bg-white p-3 h-100 rounded-2xl shadow-lg hover:scale-105 transition">
+                <img src="https://www.thecookierookie.com/wp-content/uploads/2023/05/featured-grilled-salmon-recipe.jpg" alt="Dish 1" class="w-full h-60 object-cover rounded-2xl">
+                <h3 class="text-xl font-semibold mt-4">Grilled Salmon</h3>
+                <p class="text-gray-600 mt-2">Freshly grilled salmon with herbs and lemon.</p>
+                <p class="text-red-600 font-bold mt-2">₹199.00</p>
+            </article>
+            <article class="bg-white p-3 h-100 rounded-2xl shadow-lg hover:scale-105 transition">
+                <img src="https://cdn.loveandlemons.com/wp-content/uploads/opengraph/2022/06/pasta-primavera-1.jpg" alt="Dish 2" class="w-full h-60 object-cover rounded-2xl">
+                <h3 class="text-xl font-semibold mt-4">Pasta Primavera</h3>
+                <p class="text-gray-600 mt-2">Classic Italian pasta with fresh vegetables.</p>
+                <p class="text-red-600 font-bold mt-2">₹199.00</p>
+            </article>
+            <article class="bg-white p-3 h-100 rounded-2xl shadow-lg hover:scale-105 transition">
+                <img src="https://groundbeefrecipes.com/wp-content/uploads/double-bacon-cheeseburger-recipe-6.jpg" alt="Dish 3" class="w-full h-60 object-cover rounded-2xl">
+                <h3 class="text-xl font-semibold mt-4">Cheeseburger</h3>
+                <p class="text-gray-600 mt-2">Juicy burger with melted cheese and fresh toppings.</p>
+                <p class="text-red-600 font-bold mt-2">₹199.00</p>
+            </article>
+            <article class="bg-white p-3 h-100 rounded-2xl shadow-lg hover:scale-105 transition">
+                <img src="https://uk.ooni.com/cdn/shop/articles/20220211142645-margherita-9920_e41233d5-dcec-461c-b07e-03245f031dfe.jpg?v=1737105431&width=1080" alt="Dish 3" class="w-full h-60 object-cover rounded-2xl">
+                <h3 class="text-xl font-semibold mt-4">Margherita Pizza</h3>
+                <p class="text-gray-600 mt-2">A light sweet tomatoes garnished with basil.</p>
+                <p class="text-red-600 font-bold mt-2">₹199.00</p>
+            </article>
+            <article class="bg-white p-3 h-100 rounded-2xl shadow-lg hover:scale-105 transition">
+                <img src="https://s23209.pcdn.co/wp-content/uploads/2023/01/220905_DD_Chx-Caesar-Salad_051.jpg" alt="Dish 3" class="w-full h-60 object-cover rounded-2xl">
+                <h3 class="text-xl font-semibold mt-4">Caesar Salad</h3>
+                <p class="text-gray-600 mt-2">Crispy grilled chicken and an easy dressing!</p>
+                <p class="text-red-600 font-bold mt-2">₹199.00</p>
+            </article>
+            <article class="bg-white p-3 h-100 rounded-2xl shadow-lg hover:scale-105 transition">
+                <img src="https://www.southernliving.com/thmb/bbDY1d_ySIrCFcq8WNBkR-3x6pU=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/2589601_Mailb_Mailbox_Apple_Pie_003-da802ff7a8984b2fa9aa0535997ab246.jpg" alt="Dish 3" class="w-full h-60 object-cover rounded-2xl">
+                <h3 class="text-xl font-semibold mt-4">Apple Pie</h3>
+                <p class="text-gray-600 mt-2">A thick buttery crust filled with a high pile of apples.</p>
+                <p class="text-red-600 font-bold mt-2">₹199.00</p>
+            </article>
+        </section>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="p-10 text-center">
+        <h2 class="text-3xl font-bold text-gray-800 mb-4">Get in Touch</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto mb-6">We'd love to hear from you. Leave us feedback or inquiries below.</p>
+        <form class="max-w-lg mx-auto bg-white p-6 rounded-lg shadow-lg">
+            <input type="text" placeholder="Your Name" class="w-full p-3 border rounded-lg mb-4">
+            <input type="email" placeholder="Your Email" class="w-full p-3 border rounded-lg mb-4">
+            <textarea placeholder="Your Message" class="w-full p-3 border rounded-lg mb-4"></textarea>
+            <button class="bg-red-600 text-white font-semibold px-6 py-3 rounded-lg shadow-lg hover:bg-red-700">Submit</button>
+        </form>
+    </section>
+
+    </main>
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white text-center p-4">
+        <p>&copy; 2025 Gourmet Delights. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

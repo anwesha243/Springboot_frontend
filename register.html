@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="font-sans bg-gray-100">
+    <header>
+        <!-- Navigation Bar -->
+        <nav class="bg-gradient-to-r from-pink-50 via-red-50 to-purple-100  shadow-md p-4 fixed top-0 left-0 right-0 z-20">
+            <section class="container mx-auto flex justify-between items-center">
+                <h1 class="text-2xl font-bold text-red-600">Gourmet Delights</h1>
+                <ul class="hidden md:flex space-x-6">
+                    <li><a href="index.html" class="text-gray-700 hover:text-red-600">Home</a></li>
+                    <li><a href="menu.html" class="text-gray-700 hover:text-red-600">Menu</a></li>
+                    <li><a href="services.html" class="text-gray-700 hover:text-red-600">Services</a></li>               
+                    <li><a href="about.html" class="text-gray-700 hover:text-red-600">About Us</a></li>
+                    <li><a href="cart.html" class="text-gray-700 hover:text-red-600">Cart</a></li>
+                    <li><a href="profile.html" class="text-gray-700 hover:text-red-600">Profile</a>
+                        <button class="text-gray-700 hover:text-red-600" ></button>
+                    </li>
+                </ul>
+                <button class="lg:hidden absolute right-4">=</button>
+            </section>
+        </nav>
+    </header>
+
+    <div class="h-screen flex items-center justify-center">
+        <div class="w-full md:w-1/2 flex items-center justify-center h-3/4 bg-purple-50 border rounded-2xl shadow-xl mt-16">
+            <div class="w-full max-w-md px-8">
+                <h3 class="text-3xl">Welcome to </h3>
+                <h3 class="text-red-600 font-semibold text-4xl">Gourmet Delights</h3>
+                <h4 class="text-2xl mb-5">Create Your Account</h4>
+                <form autocomplete="off" action="/users/register" method="post">
+                    <input class="bg-gray-100 block w-full px-3 py-2 border rounded-md mb-3" type="text" placeholder="Full Name" name="fullname">
+                    <input class="bg-gray-100 block w-full px-3 py-2 border rounded-md mb-3" type="email" placeholder="Email" name="email">
+                    <input class="bg-gray-100 block w-full px-3 py-2 border rounded-md mb-3" type="text" placeholder="Country" required>
+                    <input class="bg-gray-100 block w-full px-3 py-2 border rounded-md mb-3" type="text" placeholder="Phone" required>
+                    <div class="relative">
+                        <input id="password" class="block bg-gray-100 w-full px-3 py-2 border rounded-md mb-3" type="password" placeholder="Password" name="password" required>
+                        <input type="checkbox" id="show-password" class="mt-2 cursor-pointer">
+                        <label for="show-password" class="ml-2 text-sm text-gray-600 cursor-pointer">Show Password</label>
+                    </div>
+                    <button type="submit" class="w-full py-3 mt-2 bg-red-500 text-white rounded-lg hover:bg-red-600" onclick="">Create My Account</button>
+                </form>
+                <script>
+                    document.getElementById("show-password").addEventListener("change", function() {
+                        const passwordField = document.getElementById("password");
+                        passwordField.type = this.checked ? "text" : "password";
+                    });
+                </script>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
